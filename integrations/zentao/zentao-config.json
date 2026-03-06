@@ -1,0 +1,25 @@
+{
+  "url": "https://kidtest.xiaohongben888.com:9999",
+  "token": "YOUR_ZENTAO_TOKEN_HERE",
+  "defaultProduct": 1,
+  "defaultAssignedTo": "admin",
+  "severityMapping": {
+    "400": 3,
+    "401": 3,
+    "403": 3,
+    "404": 3,
+    "500": 1,
+    "502": 1,
+    "503": 2,
+    "timeout": 2,
+    "business_error": 3
+  },
+  "autoCreateThreshold": {
+    "minFailureRate": 20,
+    "criticalEndpoints": [
+      "/auth/login",
+      "/advanced/initStudy",
+      "/advanced/exitStudy"
+    ]
+  }
+}
